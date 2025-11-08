@@ -1,0 +1,29 @@
+    .rating-star {
+        color: #ccc;
+        font-size: 22px;
+        transition: color 0.2s;
+    }
+
+    .rating-star.filled {
+        color: #fbc02d;
+    }
+
+    .rating-star:hover {
+        transform: scale(1.2);
+    }
+
+    .header-container {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .minWidth {
+        min-width: 200px;
+    }
+
+    .table-container {
+        max-height: 400px;
+        max-width: 100%;
+        overflow: auto;
+    }

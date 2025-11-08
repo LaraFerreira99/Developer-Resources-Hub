@@ -1,0 +1,7 @@
+<mat-form-field  class="category-filter">
+    <mat-label>Filter by Category</mat-label>
+    <mat-select [(ngModel)]="selected" (selectionChange)="onSelectCategory()">
+      <mat-option [value]="0">All</mat-option>
+      <mat-option *ngFor="let cat of categories" [value]="cat.id">{{ cat.name }}</mat-option>
+    </mat-select>
+</mat-form-field>
